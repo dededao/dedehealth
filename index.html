@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>智慧健康·得德岛 | 官方网站</title>
+<script src="assets/tailwindcss.js"></script>
+<style>
+  :root{
+    --brand:#0f7b6c;
+    --brand-rgb:15,123,108;
+    --deep:#0d2f2a;
+    --deep-rgb:13,47,42;
+    --gold:#bf9a58;
+    --gold-rgb:191,154,88;
+    --paper:#f7f5f0;
+    --ink:#1c2a28;
+    --muted:#5e6e6a;
+    --line:rgba(13,47,42,.10);
+  }
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei',sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .serif{font-family:'Songti SC','STSong','SimSun',Georgia,serif;}
+  .cn-track{letter-spacing:.20em;}
+  .num{font-family:Georgia,'Times New Roman',serif;}
+  .card-hover{transition:transform .55s cubic-bezier(.2,.8,.2,1),box-shadow .55s cubic-bezier(.2,.8,.2,1);}
+  .card-hover:hover{transform:translateY(-6px);box-shadow:0 26px 50px -26px rgba(13,47,42,.38);}
+  .rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both;}
+  @keyframes rise{from{opacity:.92;transform:translateY(16px);}to{opacity:1;transform:none;}}
+  .gallery{scroll-snap-type:x mandatory;}
+  .gallery > figure{scroll-snap-align:start;}
+  .gallery::-webkit-scrollbar{height:6px;}
+  .gallery::-webkit-scrollbar-thumb{background:rgba(var(--brand-rgb),.45);border-radius:99px;}
+  .gallery::-webkit-scrollbar-track{background:rgba(13,47,42,.06);border-radius:99px;}
+  .hairline{height:1px;background:linear-gradient(90deg,transparent,rgba(var(--gold-rgb),.75),transparent);}
+  .tab-btn{transition:all .35s cubic-bezier(.2,.8,.2,1);}
+  .tab-btn[aria-selected="true"]{background:rgb(var(--deep-rgb));color:#fff;border-color:rgb(var(--deep-rgb));}
+  .tab-btn[aria-selected="false"]{background:transparent;color:var(--muted);border-color:rgba(13,47,42,.18);}
+  details.dev{border-top:1px solid var(--line);}
+  details.dev summary{cursor:pointer;list-style:none;}
+  details.dev summary::-webkit-details-marker{display:none;}
+  details.dev[open] .chev{transform:rotate(180deg);}
+  .chev{transition:transform .35s cubic-bezier(.2,.8,.2,1);}
+  .aspectcard{aspect-ratio:4/3;}
+</style>
+</head>
+<body>
+
+<!-- ============ 顶部导航 ============ -->
+<header id="topbar" class="sticky top-0 z-50 backdrop-blur-xl bg-[rgba(247,245,240,.82)] border-b border-[var(--line)]">
+  <div class="max-w-[1240px] mx-auto px-5 md:px-8 h-[68px] flex items-center justify-between gap-4">
+    <a href="#home" class="flex items-center gap-3 shrink-0">
+      <img src="images/logo.png" alt="智慧健康·得德岛标识" class="w-[40px] h-[40px] shrink-0 object-contain">
+      <span class="serif text-[19px] md:text-[21px] font-bold text-[var(--deep)] cn-track">得德岛</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-1 text-[15px]">
+      <a href="#dedao"   class="px-4 py-2 rounded-full text-[var(--ink)] hover:bg-[rgba(var(--brand-rgb),.08)] hover:text-[var(--brand)] transition">得德岛</a>
+      <a href="#hotel"   class="px-4 py-2 rounded-full text-[var(--ink)] hover:bg-[rgba(var(--brand-rgb),.08)] hover:text-[var(--brand)] transition">大酒店</a>
+      <a href="#farm"    class="px-4 py-2 rounded-full text-[var(--ink)] hover:bg-[rgba(var(--brand-rgb),.08)] hover:text-[var(--brand)] transition">生态农业</a>
+      <a href="#canteen" class="px-4 py-2 rounded-full text-[var(--ink)] hover:bg-[rgba(var(--brand-rgb),.08)] hover:text-[var(--brand)] transition">爱心餐厅</a>
+    </nav>
+    <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[rgb(var(--brand-rgb))] text-white text-[14px] hover:bg-[rgb(var(--deep-rgb))] transition">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="w-[16px] h-[16px] shrink-0"><path d="M3 6.5l9 6 9-6"/><rect x="3" y="4.5" width="18" height="15" rx="2.5"/></svg>
+      联系我们
+    </a>
+  </div>
+</header>
+
+<!-- ============ 首屏 ============ -->
+<section id="home" class="relative overflow-hidden">
+  <img src="images/art2_03.jpg" alt="得德岛苏式建筑之美" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0" style="background:linear-gradient(100deg,rgba(9,38,34,.90) 0%,rgba(11,48,43,.72) 46%,rgba(13,58,51,.38) 100%)"></div>
+  <div class="relative max-w-[1240px] mx-auto px-5 md:px-8 min-h-[300px] md:min-h-[540px] py-14 md:py-24 flex flex-col justify-center">
+    <p class="rise text-[12px] md:text-[13px] text-[rgba(255,255,255,.82)] cn-track mb-5">江苏 · 东台 · 新街镇 大赉路 1 号</p>
+    <h1 class="rise serif text-[34px] md:text-[58px] leading-[1.15] font-black text-white mb-5" style="animation-delay:.08s">
+      智慧健康 · 得德岛
+    </h1>
+    <div class="rise w-[64px] mb-6" style="animation-delay:.14s"><div class="hairline"></div></div>
+    <p class="rise serif text-[17px] md:text-[24px] text-[rgba(255,255,255,.94)] leading-relaxed mb-3" style="animation-delay:.18s">
+      德者，得也，得其道于心而不失之谓也。
+    </p>
+    <p class="rise text-[12px] md:text-[13px] text-[rgba(255,255,255,.66)] mb-8" style="animation-delay:.22s">——【宋】朱熹《四书章句集注》</p>
+    <p class="rise max-w-[640px] text-[15px] md:text-[17px] leading-[1.75] text-[rgba(255,255,255,.86)] mb-9" style="animation-delay:.26s">
+      以科技为载体的“1+X”智慧康养文化综合体，融合功能农业、旅居养老与 CCRC 康养，汇聚海内外优势资源，让长者乐活养老，福享晚年。
+    </p>
+    <div class="rise flex flex-wrap gap-3" style="animation-delay:.30s">
+      <a href="#dedao" class="px-6 py-3 rounded-full bg-[rgb(var(--gold-rgb))] text-[#241a06] text-[15px] font-medium hover:brightness-110 transition">健康智慧·得德岛</a>
+      <a href="#hotel" class="px-6 py-3 rounded-full border border-[rgba(255,255,255,.5)] text-white text-[15px] hover:bg-[rgba(255,255,255,.14)] transition">得德岛大酒店</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 数据条 ============ -->
+<section class="bg-white border-b border-[var(--line)]">
+  <div class="max-w-[1240px] mx-auto px-5 md:px-8 py-10 md:py-12 grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-6">
+    <div>
+      <p class="num text-[30px] md:text-[40px] leading-none text-[var(--brand)] font-bold">3.26<span class="text-[15px] md:text-[18px] ml-1">亿元</span></p>
+      <p class="mt-3 text-[13px] md:text-[14px] text-[var(--muted)] leading-relaxed">王尤山先生于故土出资建设</p>
+    </div>
+    <div>
+      <p class="num text-[30px] md:text-[40px] leading-none text-[var(--brand)] font-bold">2400<span class="text-[15px] md:text-[18px] ml-1">余册</span></p>
+      <p class="mt-3 text-[13px] md:text-[14px] text-[var(--muted)] leading-relaxed">将军书屋现藏图书</p>
+    </div>
+    <div>
+      <p class="num text-[30px] md:text-[40px] leading-none text-[var(--brand)] font-bold">2000<span class="text-[15px] md:text-[18px] ml-1">㎡</span></p>
+      <p class="mt-3 text-[13px] md:text-[14px] text-[var(--muted)] leading-relaxed">延寿堂 · 康养中心面积</p>
+    </div>
+    <div>
+      <p class="num text-[30px] md:text-[40px] leading-none text-[var(--brand)] font-bold">52<span class="text-[15px] md:text-[18px] ml-1">㎡</span></p>
+      <p class="mt-3 text-[13px] md:text-[14px] text-[var(--muted)] leading-relaxed">“智慧化”指挥大厅 LED 曲面屏</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 板块一 · 得德岛 ============ -->
+<section id="dedao" class="bg-[var(--paper)]">
+  <div class="max-w-[1240px] mx-auto px-5 md:px-8 py-14 md:py-20">
+
+    <p class="text-[12px] md:text-[13px] text-[var(--gold)] cn-track mb-3">01 / 得德岛</p>
+    <h2 class="serif text-[26px] md:text-[38px] leading-tight font-bold text-[var(--deep)] mb-4">大赉路 1 号，厚植波澜壮阔的创业史</h2>
+    <p class="max-w-[760px] text-[15px] md:text-[16px] leading-[1.8] text-[var(--muted)] mb-12">
+      从张謇筹建“大赉盐垦股份公司”，到今日的智慧康养文化综合体，大赉路 1 号承载着一份对故土深沉的感恩。
+    </p>
+
+    <!-- 时间线 -->
+    <div class="grid md:grid-cols-[1.15fr_1fr] gap-10 md:gap-14 items-start mb-16">
+      <div class="relative pl-7">
+        <div class="absolute left-[7px] top-2 bottom-2 w-[1px] bg-[rgba(var(--brand-rgb),.28)]"></div>
+
+        <div class="relative mb-9">
+          <span class="absolute -left-7 top-[6px] w-[15px] h-[15px] rounded-full bg-[var(--paper)] border-2 border-[var(--brand)]"></span>
+          <p class="num text-[19px] md:text-[22px] font-bold text-[var(--brand)] leading-none mb-2">1912</p>
+          <p class="text-[15px] md:text-[16px] leading-[1.75] text-[var(--ink)]">民营企业家先贤和楷模张謇率队沿吕四向北考察，认定盐城沿海滩涂适宜植棉。</p>
+        </div>
+
+        <div class="relative mb-9">
+          <span class="absolute -left-7 top-[6px] w-[15px] h-[15px] rounded-full bg-[var(--paper)] border-2 border-[var(--brand)]"></span>
+          <p class="num text-[19px] md:text-[22px] font-bold text-[var(--brand)] leading-none mb-2">1914</p>
+          <p class="text-[15px] md:text-[16px] leading-[1.75] text-[var(--ink)]">张謇派人赴东台新街实地勘察，正式筹建“大赉盐垦股份公司”。</p>
+        </div>
+
+        <div class="relative mb-9">
+          <span class="absolute -left-7 top-[6px] w-[15px] h-[15px] rounded-full bg-[var(--paper)] border-2 border-[var(--brand)]"></span>
+          <p class="num text-[19px] md:text-[22px] font-bold text-[var(--brand)] leading-none mb-2">1916</p>
+          <p class="text-[15px] md:text-[16px] leading-[1.75] text-[var(--ink)]">自海门、启东动员移民 3500 多户、18200 余人佃地开荒，植棉垦殖，一度人丁兴旺、商贸繁荣。</p>
+        </div>
+
+        <div class="relative mb-9">
+          <span class="absolute -left-7 top-[6px] w-[15px] h-[15px] rounded-full bg-[var(--paper)] border-2 border-[var(--gold)]"></span>
+          <p class="num text-[19px] md:text-[22px] font-bold text-[var(--gold)] leading-none mb-2">2017</p>
+          <p class="text-[15px] md:text-[16px] leading-[1.75] text-[var(--ink)]">三德智慧健康产业集团董事局王尤山先生出资 3.26 亿元，在故土规划建设“智慧健康·得德岛”。</p>
+        </div>
+
+        <div class="relative">
+          <span class="absolute -left-7 top-[6px] w-[15px] h-[15px] rounded-full bg-[var(--brand)]"></span>
+          <p class="num text-[19px] md:text-[22px] font-bold text-[var(--brand)] leading-none mb-2">2021</p>
+          <p class="text-[15px] md:text-[16px] leading-[1.75] text-[var(--ink)]">大赉路 1 号蜕变为以科技为载体的“1+X”智慧康养文化综合体，构建一体化智慧健康管理与康养新模式。</p>
+        </div>
+      </div>
+
+      <figure class="rounded-2xl overflow-hidden shadow-[0_30px_60px_-40px_rgba(13,47,42,.55)]">
+        <img src="images/art2_00.jpg" alt="先贤和楷模张謇" class="w-full h-[280px] md:h-[420px] object-cover">
+        <figcaption class="bg-white px-4 py-3 text-[12px] text-[var(--muted)]">《先贤和楷模张謇》 江建华 摄</figcaption>
+      </figure>
+    </div>
+
+    <!-- 两大特色 tab -->
+    <div class="mb-16">
+      <div class="flex items-center gap-3 mb-6" role="tablist" aria-label="得德岛的两大特色">
+        <button role="tab" aria-selected="true" data-tab="smart" class="tab-btn px-6 py-3 rounded-full border text-[15px]">第一个特色 · 智慧</button>
+        <button role="tab" aria-selected="false" data-tab="health" class="tab-btn px-6 py-3 rounded-full border text-[15px]">第二个特色 · 健康</button>
+      </div>
+
+      <div data-panel="smart" class="rounded-2xl bg-white border border-[var(--line)] p-6 md:p-10">
+        <h3 class="serif text-[20px] md:text-[26px] font-bold text-[var(--deep)] mb-4">整个园区是智慧化的</h3>
+        <p class="text-[15px] md:text-[16px] leading-[1.85] text-[var(--muted)] max-w-[900px]">
+          无论是养老，还是酒店，还是生态农业，中国的智慧化产品在这里都有落地，研发的智慧化产品也都能在这里得到应用。全岛运营由“智慧化”指挥大厅统一调度，接入智能化集成管理平台，实现各项运营情况的全面掌握与快速指挥。
+        </p>
+      </div>
+
+      <div data-panel="health" class="hidden rounded-2xl bg-white border border-[var(--line)] p-6 md:p-10">
+        <h3 class="serif text-[20px] md:text-[26px] font-bold text-[var(--deep)] mb-4">健康提倡“四养”</h3>
+        <p class="text-[15px] md:text-[16px] leading-[1.85] text-[var(--muted)] max-w-[900px]">
+          心养、食养、元养、医养，四养融合，为岛上来的客人打造一个健康快乐的环境。
+        </p>
+      </div>
+    </div>
+
+    <!-- 四养卡片 -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-16">
+      <div class="card-hover rounded-2xl bg-white border border-[var(--line)] p-6">
+        <svg viewBox="0 0 24 24" fill="none" stroke="rgb(15,123,108)" stroke-width="1.6" class="w-[28px] h-[28px] shrink-0 mb-4"><path d="M12 20s-7-4.6-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.4-7 10-7 10z"/></svg>
+        <h4 class="text-[17px] font-bold text-[var(--deep)] mb-2">心养</h4>
+        <p class="text-[14px] leading-[1.75] text-[var(--muted)]">修身修心，静养心性。</p>
+      </div>
+      <div class="card-hover rounded-2xl bg-white border border-[var(--line)] p-6">
+        <svg viewBox="0 0 24 24" fill="none" stroke="rgb(15,123,108)" stroke-width="1.6" class="w-[28px] h-[28px] shrink-0 mb-4"><path d="M12 3c4 3 6.5 6 6.5 9.5A6.5 6.5 0 015.5 12.5C5.5 9 8 6 12 3z"/><path d="M12 21v-7"/></svg>
+        <h4 class="text-[17px] font-bold text-[var(--deep)] mb-2">食养</h4>
+        <p class="text-[14px] leading-[1.75] text-[var(--muted)]">自有生态农业园，来岛客人都食用健康食品。</p>
+      </div>
+      <div class="card-hover rounded-2xl bg-white border border-[var(--line)] p-6">
+        <svg viewBox="0 0 24 24" fill="none" stroke="rgb(15,123,108)" stroke-width="1.6" class="w-[28px] h-[28px] shrink-0 mb-4"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v5l3.2 2"/></svg>
+        <h4 class="text-[17px] font-bold text-[var(--deep)] mb-2">元养</h4>
+        <p class="text-[14px] leading-[1.75] text-[var(--muted)]">与中国中医科学院合作，挖掘民间华佗秘方，发扬中医药事业。</p>
+      </div>
+      <div class="card-hover rounded-2xl bg-white border border-[var(--line)] p-6">
+        <svg viewBox="0 0 24 24" fill="none" stroke="rgb(15,123,108)" stroke-width="1.6" class="w-[28px] h-[28px] shrink-0 mb-4"><path d="M12 4v16M4 12h16"/><rect x="3" y="3" width="18" height="18" rx="4"/></svg>
+        <h4 class="text-[17px] font-bold text-[var(--deep)] mb-2">医养</h4>
+        <p class="text-[14px] leading-[1.75] text-[var(--muted)]">远程医疗对接上海、北京、广州大医院专家网上会诊，也可请专家上岛讲学、面诊。</p>
+      </div>
+    </div>
+
+    <!-- 园林实景横滑 -->
+    <div class="mb-16">
+      <div class="flex items-end justify-between gap-4 mb-6">
+        <h3 class="serif text-[20px] md:text-[26px] font-bold text-[var(--deep)]">苏式园林实景</h3>
+        <p class="text-[12px] text-[var(--muted)] hidden sm:block">左右滑动浏览 →</p>
+      </div>
+      <div class="gallery flex gap-5 overflow-x-auto pb-4">
+        <figure class="shrink-0 w-[260px] md:w-[380px] rounded-2xl overflow-hidden bg-white border border-[var(--line)]">
+          <img src="images/art1_00.jpg" alt="苏式园林建筑之美" class="w-full h-[180px] md:h-[250px] object-cover">
+          <figcaption class="px-4 py-3 text-[12px] text-[var(--muted)]">《苏式园林建筑之美》 孙公甫 摄</figcaption>
+        </figure>
+        <figure class="shrink-0 w-[260px] md:w-[380px] rounded-2xl overflow-hidden bg-white border border-[var(--line)]">
+          <img src="images/art1_01.jpg" alt="期云亭" class="w-full h-[180px] md:h-[250px] object-cover">
+          <figcaption class="px-4 py-3 text-[12px] text-[var(--muted)]">《期云亭》 严正东 摄</figcaption>
+        </figure>
+        <figure class="shrink-0 w-[260px] md:w-[380px] rounded-2xl overflow-hidden bg-white border border-[var(--line)]">
+          <img src="images/art1_02.jpg" alt="园中即景" class="w-full h-[180px] md:h-[250px] object-cover">
+          <figcaption class="px-4 py-3 text-[12px] text-[var(--muted)]">《暖》 陆志祥 摄</figcaption>
+        </figure>
+        <figure class="shrink-0 w-[260px] md:w-[380px] rounded-2xl overflow-hidden bg-white border border-[var(--line)]">
+          <img src="images/art1_13.jpg" alt="美丽的得德岛" class="w-full h-[180px] md:h-[250px] object-cover">
+          <figcaption class="px-4 py-3 text-[12px] text-[var(--muted)]">《美丽的得德岛》 张捷 摄</figcaption>
+        </figure>
+        <figure class="shrink-0 w-[260px] md:w-[380px] rounded-2xl overflow-hidden bg-white border border-[var(--line)]">
+          <img src="images/art1_14.jpg" alt="夜幕下的得德岛" class="w-full h-[180px] md:h-[250px] object-cover">
+          <figcaption class="px-4 py-3 text-[12px] text-[var(--muted)]">《夜幕下的得德岛》 孙公甫 摄</figcaption>
+        </figure>
+        <figure class="shrink-0 w-[260px] md:w-[380px] rounded-2xl overflow-hidden bg-white border border-[var(--line)]">
+          <img src="images/art2_01.jpg" alt="苏式建筑之美" class="w-full h-[180px] md:h-[250px] object-cover">
+          <figcaption class="px-4 py-3 text-[12px] text-[var(--muted)]">《苏式建筑之美》 宋峤 摄</figcaption>
+        </figure>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ 板块二 · 大酒店 ============ -->
+<section id="hotel" class="bg-white border-y border-[var(--line)]">
+  <div class="max-w-[1240px] mx-auto px-5 md:px-8 py-14 md:py-20">
+    <p class="text-[12px] md:text-[13px] text-[var(--gold)] cn-track mb-3">02 / 大酒店</p>
+    <h2 class="serif text-[26px] md:text-[38px] leading-tight font-bold text-[var(--deep)] mb-4">江苏得德岛大酒店</h2>
+    <p class="max-w-[780px] text-[15px] md:text-[16px] leading-[1.8] text-[var(--muted)] mb-10">
+      智慧健康主题酒店，坐落于江苏省东台市新街镇大赉路 1 号。酒店采用苏式建筑风格——苏式建筑是中国的国粹，融合中华民族优秀文化，是中华大国工匠精神的杰出代表。
+    </p>
+
+    <figure class="rounded-2xl overflow-hidden mb-12">
+      <img src="images/art2_02.jpg" alt="江苏得德岛大酒店" class="w-full h-[220px] md:h-[400px] object-cover">
+      <figcaption class="bg-[var(--paper)] px-5 py-3 text-[12px] text-[var(--muted)]">《江苏得德岛大酒店》 严正 摄</figcaption>
+    </figure>
+
+    <div class="grid md:grid-cols-2 gap-10 md:gap-14 items-center">
+      <div>
+        <h3 class="serif text-[20px] md:text-[24px] font-bold text-[var(--deep)] mb-4">宿在园中，养在酒店西侧</h3>
+        <p class="text-[15px] md:text-[16px] leading-[1.85] text-[var(--muted)] mb-5">
+          延寿堂 · 康养中心位于智慧健康主题酒店西侧，总面积约 2000 平方米，按《医疗机构管理条例》设护士站、医生诊室、评估室、健康设备室与康复理疗室。
+        </p>
+        <ul class="space-y-3">
+          <li class="flex items-start gap-3">
+            <span class="w-[6px] h-[6px] rounded-full bg-[var(--gold)] shrink-0 mt-[10px]"></span>
+            <span class="text-[15px] leading-[1.75] text-[var(--ink)]">承载旅居养老与 CCRC 康养，构建一体化智慧健康管理新模式</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="w-[6px] h-[6px] rounded-full bg-[var(--gold)] shrink-0 mt-[10px]"></span>
+            <span class="text-[15px] leading-[1.75] text-[var(--ink)]">客房之外，可体验智慧化打卡点位与康养理疗服务</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="w-[6px] h-[6px] rounded-full bg-[var(--gold)] shrink-0 mt-[10px]"></span>
+            <span class="text-[15px] leading-[1.75] text-[var(--ink)]">岛上设爱心敬老餐厅，公益助餐同步服务周边长者</span>
+          </li>
+        </ul>
+      </div>
+      <figure class="rounded-2xl overflow-hidden shadow-[0_30px_60px_-40px_rgba(13,47,42,.5)]">
+        <img src="images/art2_03.jpg" alt="得德岛苏式建筑" class="w-full h-[260px] md:h-[400px] object-cover">
+        <figcaption class="bg-[var(--paper)] px-5 py-3 text-[12px] text-[var(--muted)]">《苏式建筑之美》 宋峤 摄</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 板块三 · 生态农业 ============ -->
+<section id="farm" class="bg-[var(--paper)]">
+  <div class="max-w-[1240px] mx-auto px-5 md:px-8 py-14 md:py-20">
+    <p class="text-[12px] md:text-[13px] text-[var(--gold)] cn-track mb-3">03 / 生态农业</p>
+    <h2 class="serif text-[26px] md:text-[38px] leading-tight font-bold text-[var(--deep)] mb-4">智慧生态农场</h2>
+    <p class="max-w-[780px] text-[15px] md:text-[16px] leading-[1.8] text-[var(--muted)] mb-10">
+      以绿色科技为载体的农业示范基地：用高科技手段实时监控农作物长势与病虫害，优选品种打造地标性农产品，联合东台农民探索绿色、高效、智慧种植新模式。
+    </p>
+
+    <div class="grid md:grid-cols-[1.2fr_1fr] gap-8 md:gap-12 items-stretch mb-12">
+      <figure class="rounded-2xl overflow-hidden bg-white border border-[var(--line)] flex flex-col">
+        <img src="images/art2_10.jpg" alt="智慧生态农场" class="w-full h-[240px] md:h-[360px] object-cover">
+        <figcaption class="px-5 py-3 text-[12px] text-[var(--muted)]">《“打卡”生态农场》 江建华 摄</figcaption>
+      </figure>
+
+      <div class="grid grid-cols-2 gap-4 content-start">
+        <div class="rounded-2xl bg-white border border-[var(--line)] p-5">
+          <p class="text-[13px] text-[var(--gold)] mb-1">无人值守气象站</p>
+          <p class="text-[15px] leading-[1.7] text-[var(--ink)]">实时监测空气温湿度、CO₂ 浓度、PM2.5 与负氧离子。</p>
+        </div>
+        <div class="rounded-2xl bg-white border border-[var(--line)] p-5">
+          <p class="text-[13px] text-[var(--gold)] mb-1">清晰度摄像头</p>
+          <p class="text-[15px] leading-[1.7] text-[var(--ink)]">对植物表型与病虫害进行实时监控。</p>
+        </div>
+        <div class="rounded-2xl bg-white border border-[var(--line)] p-5">
+          <p class="text-[13px] text-[var(--gold)] mb-1">优选品种</p>
+          <p class="text-[15px] leading-[1.7] text-[var(--ink)]">打造地标性的农产品。</p>
+        </div>
+        <div class="rounded-2xl bg-white border border-[var(--line)] p-5">
+          <p class="text-[13px] text-[var(--gold)] mb-1">带动周边</p>
+          <p class="text-[15px] leading-[1.7] text-[var(--ink)]">助力乡村振兴，促进共同富裕。</p>
+        </div>
+      </div>
+    </div>
+
+    <figure class="rounded-2xl overflow-hidden">
+      <img src="images/art2_11.jpg" alt="和谐家园" class="w-full h-[220px] md:h-[380px] object-cover">
+      <figcaption class="bg-white px-5 py-3 text-[12px] text-[var(--muted)]">《和谐家园》 严正东 摄</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ 板块四 · 爱心餐厅 ============ -->
+<section id="canteen" class="bg-[rgba(var(--deep-rgb),.96)]">
+  <div class="max-w-[1240px] mx-auto px-5 md:px-8 py-14 md:py-20">
+    <p class="text-[12px] md:text-[13px] cn-track mb-3" style="color:rgba(191,154,88,.95)">04 / 爱心餐厅</p>
+    <h2 class="serif text-[26px] md:text-[38px] leading-tight font-bold text-white mb-4">得德岛爱心敬老餐厅</h2>
+    <p class="max-w-[820px] text-[15px] md:text-[16px] leading-[1.85] text-[rgba(255,255,255,.78)] mb-12">
+      由“智慧健康得德岛”负责服务运营的敬老公益餐厅，助力解决周边高龄、独居、空巢、困难老年群体做饭难、就餐难等问题，联合社会爱心单位与爱心人士，为老人提供免费入户送餐服务。
+    </p>
+
+    <div class="grid md:grid-cols-3 gap-5 mb-14">
+      <div class="rounded-2xl p-6" style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)">
+        <p class="text-[13px] mb-2" style="color:rgba(191,154,88,.95)">餐厅宗旨</p>
+        <p class="serif text-[19px] md:text-[22px] leading-snug font-bold text-white">积小善成大爱<br>聚小爱成大德</p>
+      </div>
+      <div class="rounded-2xl p-6" style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)">
+        <p class="text-[13px] mb-2" style="color:rgba(191,154,88,.95)">餐厅核心</p>
+        <p class="serif text-[19px] md:text-[22px] leading-snug font-bold text-white">行孝 · 行善 · 感恩</p>
+      </div>
+      <div class="rounded-2xl p-6" style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)">
+        <p class="text-[13px] mb-2" style="color:rgba(191,154,88,.95)">指导思想</p>
+        <p class="text-[15px] leading-[1.75] text-white">爱国爱党、政府引领、立足村镇、面向老人、社会参与。</p>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-[1fr_1.15fr] gap-10 md:gap-14 items-start mb-14">
+      <figure class="rounded-2xl overflow-hidden">
+        <img src="images/art3_01.jpg" alt="爱心敬老餐厅" class="w-full h-[240px] md:h-[360px] object-cover">
+      </figure>
+      <div>
+        <h3 class="serif text-[20px] md:text-[24px] font-bold text-white mb-5">五类老人可享免费助餐服务</h3>
+        <ol class="space-y-4">
+          <li class="flex gap-4">
+            <span class="num text-[15px] shrink-0 w-[26px] h-[26px] rounded-full flex items-center justify-center" style="background:rgba(191,154,88,.9);color:#241a06">1</span>
+            <span class="text-[15px] leading-[1.7] text-[rgba(255,255,255,.85)]">无劳动能力、无生活来源、无赡养人的“三无”老人</span>
+          </li>
+          <li class="flex gap-4">
+            <span class="num text-[15px] shrink-0 w-[26px] h-[26px] rounded-full flex items-center justify-center" style="background:rgba(191,154,88,.9);color:#241a06">2</span>
+            <span class="text-[15px] leading-[1.7] text-[rgba(255,255,255,.85)]">无配偶和子女、无人照顾、丧失生活能力的孤寡老人</span>
+          </li>
+          <li class="flex gap-4">
+            <span class="num text-[15px] shrink-0 w-[26px] h-[26px] rounded-full flex items-center justify-center" style="background:rgba(191,154,88,.9);color:#241a06">3</span>
+            <span class="text-[15px] leading-[1.7] text-[rgba(255,255,255,.85)]">没有子女照顾、单居或夫妻双居的 80 岁以上空巢老人</span>
+          </li>
+          <li class="flex gap-4">
+            <span class="num text-[15px] shrink-0 w-[26px] h-[26px] rounded-full flex items-center justify-center" style="background:rgba(191,154,88,.9);color:#241a06">4</span>
+            <span class="text-[15px] leading-[1.7] text-[rgba(255,255,255,.85)]">领低保金或经济困难的老人</span>
+          </li>
+          <li class="flex gap-4">
+            <span class="num text-[15px] shrink-0 w-[26px] h-[26px] rounded-full flex items-center justify-center" style="background:rgba(191,154,88,.9);color:#241a06">5</span>
+            <span class="text-[15px] leading-[1.7] text-[rgba(255,255,255,.85)]">对国家有特殊贡献的老人</span>
+          </li>
+        </ol>
+        <p class="mt-5 text-[12px] text-[rgba(255,255,255,.5)]">具体由镇党委、政府和村党委（支部）决定相关人士。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 页脚 ============ -->
+<footer id="contact" class="bg-[#08211d]">
+  <div class="max-w-[1240px] mx-auto px-5 md:px-8 py-14 md:py-16">
+    <div class="grid md:grid-cols-[1.3fr_1fr_1fr] gap-10 md:gap-14">
+      <div>
+        <div class="flex items-center gap-3 mb-5">
+          <img src="images/logo.png" alt="智慧健康·得德岛标识" class="w-[44px] h-[44px] shrink-0 object-contain">
+          <span class="serif text-[20px] font-bold text-white cn-track">得德岛</span>
+        </div>
+        <p class="text-[15px] leading-[1.85] text-[rgba(255,255,255,.62)] max-w-[380px]">
+          智慧健康 · 得德岛，以科技为载体的“1+X”智慧康养文化综合体，涵盖园区、大酒店、生态农业与爱心敬老餐厅。
+        </p>
+      </div>
+
+      <div>
+        <p class="text-[13px] cn-track mb-4" style="color:rgba(191,154,88,.9)">联系我们</p>
+        <ul class="space-y-3 text-[15px] leading-[1.7] text-[rgba(255,255,255,.72)]">
+          <li>地址：江苏省东台市新街镇大赉路 1 号<br>江苏得德岛大酒店</li>
+          <li>邮箱：<a href="mailto:info@dedehealth.com" class="hover:text-white transition underline decoration-[rgba(191,154,88,.55)] underline-offset-4">info@dedehealth.com</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="text-[13px] cn-track mb-4" style="color:rgba(191,154,88,.9)">官方网站</p>
+        <p class="text-[15px] leading-[1.7] text-[rgba(255,255,255,.72)]">
+          <a href="https://www.dedehealth.com" class="hover:text-white transition underline decoration-[rgba(191,154,88,.55)] underline-offset-4">www.dedehealth.com</a>
+        </p>
+        <nav class="mt-5 grid grid-cols-2 gap-2 text-[14px] text-[rgba(255,255,255,.6)]">
+          <a href="#dedao" class="hover:text-white transition">得德岛</a>
+          <a href="#hotel" class="hover:text-white transition">大酒店</a>
+          <a href="#farm" class="hover:text-white transition">生态农业</a>
+          <a href="#canteen" class="hover:text-white transition">爱心餐厅</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="mt-12 pt-10 border-t border-[rgba(255,255,255,.1)]">
+      <p class="text-center text-[13px] cn-track mb-2" style="color:rgba(191,154,88,.9)">关注我们</p>
+      <p class="text-center text-[13px] text-[rgba(255,255,255,.5)] mb-8">微信扫描二维码，关注官方帐户。</p>
+      <div class="flex flex-wrap justify-center sm:justify-between items-start gap-8">
+        <figure class="flex flex-col items-center gap-2">
+          <img src="images/qr_wechat_gongzhonghao.png" alt="微信公众号二维码" class="w-[150px] h-[150px] rounded-xl bg-white p-1.5 object-contain" loading="lazy">
+          <figcaption class="text-[13px] text-[rgba(255,255,255,.62)] cn-track">微信公众号</figcaption>
+        </figure>
+        <figure class="flex flex-col items-center gap-2">
+          <img src="images/qr_wechat_kefu.png" alt="微信客服二维码" class="w-[150px] h-[150px] rounded-xl bg-white p-1.5 object-contain" loading="lazy">
+          <figcaption class="text-[13px] text-[rgba(255,255,255,.62)] cn-track">微信客服</figcaption>
+        </figure>
+        <figure class="flex flex-col items-center gap-2">
+          <img src="images/qr_wechat_shipinhao.png" alt="微信视频号二维码" class="w-[150px] h-[150px] rounded-xl bg-white p-1.5 object-contain" loading="lazy">
+          <figcaption class="text-[13px] text-[rgba(255,255,255,.62)] cn-track">微信视频号</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // 板块特色切换
+  (function(){
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"][data-tab]'));
+    var panels = Array.prototype.slice.call(document.querySelectorAll('[data-panel]'));
+    tabs.forEach(function(tab){
+      tab.addEventListener('click', function(){
+        tabs.forEach(function(t){
+          t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+        });
+        panels.forEach(function(p){
+          p.classList.toggle('hidden', p.getAttribute('data-panel') !== tab.getAttribute('data-tab'));
+        });
+      });
+    });
+  })();
+
+  // 顶部导航滚动态
+  (function(){
+    var bar = document.getElementById('topbar');
+    var onScroll = function(){
+      if(window.scrollY > 24){
+        bar.classList.add('shadow-[0_10px_30px_-20px_rgba(13,47,42,.55)]');
+      }else{
+        bar.classList.remove('shadow-[0_10px_30px_-20px_rgba(13,47,42,.55)]');
+      }
+    };
+    window.addEventListener('scroll', onScroll, {passive:true});
+    onScroll();
+  })();
+</script>
+</body>
+</html>
