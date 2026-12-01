@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 百度站长平台建议提交 sitemap，加速收录
+Sitemap: https://www.dedehealth.com/sitemap.xml
